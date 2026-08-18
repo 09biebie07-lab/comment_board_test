@@ -1,0 +1,152 @@
+
+body{
+    font-family: "SimSun", "宋体"， serif;
+    overflow-x: auto;
+}
+.flex{
+    display: flex;
+    align-items: center;
+}
+.container{
+    max-width: 100%;
+    box-shadow: 0 0 2px;
+    background-color: #d3d3d3;
+    margin-inline: auto;
+    overflow: hidden;
+    margin-left: 100;
+    max-width: 1000px;
+}
+.main-nav{
+    justify-content: center;
+    padding-block: 8px;
+}
+.nav-links{
+    top: 0;
+    z-index: 0;
+    left: 0;
+    right: 0;
+}
+.nav-item{
+    padding:0px 25px;
+    border-right: 1px solid #999;
+}
+.nav-item:last-child{
+    border-right: none;
+}
+
+.nav-links ul{
+    list-style-type:None;
+    display: flex;
+    margin: 0px;
+    padding: 10;
+    writing-mode: horizontal-tb;
+    flex-wrap: nowrap;    
+    white-space: nowrap; 
+    overflow-x: auto; 
+}
+
+
+/*搜索栏*/
+.search-button{
+    cursor: pointer;
+    height: 30px;
+}
+.search-bar{
+    text-align: center;
+    height: 30px;
+    display: flex;
+    margin-left: 200px;
+}
+.news-input{
+    height: 25px;
+}
+
+
+/*新闻栏*/
+.test-box{
+   
+    width: 1000px;
+    margin: 10px auto 0;
+    gap:10px;
+    justify-content: center;
+    object-fit: contain;
+    max-width: 800px;
+}
+
+.test-box ul{
+
+    list-style-type:None;
+
+}
+
+.text1{
+    border-left:1px solid #d3d3d3;
+    border-top:1px solid #d3d3d3;
+    border-right: 1px solid #d3d3d3;
+    width: 800px;
+    height: 1500px;
+    padding-right: 10px;
+    
+}
+
+.image_pho{
+        text-align: center;
+}
+
+.text1 p{
+    display: flex;
+    margin-left: 30px;
+    font-size: 12pt;
+    
+}
+.text1 textarea{
+    display: center;
+    margin-left: 30px;
+    font-size: 12pt;
+    width: 300px;
+    height:100px;
+    resize: none;
+    
+}
+
+.text2 p{
+        margin-bottom: 0px;
+        color:black;
+        font-size: 15px;
+        margin-right: 20px;
+        margin-left: -45px;
+        margin-top: -5px; 
+}
+
+.text2 li{
+        margin-bottom: 0px;
+        color:black;
+        font-size: 14px;
+        margin-right: 50px;
+        margin-left: -15px;
+        margin-top: 10px; 
+
+}
+.text1 li{
+    margin-bottom: -10px;
+    margin-top: -2px
+}
+
+.news-list li::marker {
+    margin-right: 10px; 
+    font-size: 20px;
+    font-weight: bold;
+    color: #999;
+}
+
+
+
+
+
+
+.comments{
+    margin-left: 30px;
+    margin-top: 100px;
+    display:inline
+}
+
