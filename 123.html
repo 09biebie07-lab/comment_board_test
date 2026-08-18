@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel = "stylesheet" href = "style_news.css">
+</head>
+<body>
+    <div class = "icon">
+        <image src ="yaboo.png" width = 200px >
+    </div>
+    <div class = "main-nav container flex">
+         <div class = "nav-links" >
+            <ul>
+                <li class = "nav-item"><a href= "123.html">法律</a></li>
+                <li class = "nav-item">社会</li>
+                <li class = "nav-item">金融</li>
+                <li class = "nav-item">国际</li>
+                <li class = "nav-item">国内</li>
+                <li class = "nav-item">留言板</li>
+            </ul>
+        </div>
+        <div class = "search-bar">
+        <input type = "text" id = "SearchInput" class = "news-input" placeholder="e.g. 成步堂龙一">
+        <button class = "search-button" id = "search-button"> Search </button>
+    </div>
+    </div>
+
+        <script>
+            const searchInput = document.getElementById('SearchInput');
+            const searchButton = document.getElementById('search-button');
+            function search(){
+                const keyword = searchInput.value.trim()
+                if (keyword === "成步堂龙一"|| keyword === "成步堂"){
+                    window.location.href = "123.html";
+                }
+
+                else if(keyword === "王泥喜" || keyword === "王泥喜法介"){
+                    window.location.href = "456.html";
+
+                } 
+            }
+
+            searchButton.addEventListener("click", search);
+            searchInput.addEventListener("keydown", function(event){
+                if(event.key === "Enter"){
+                    search();
+                }
+            })
+        </script>
+    
+
+    <div class = "test-box" >
+        <div class="text1">
+            <h2 style = "text-align:center;">七年前的案件沉冤昭雪，成步堂龙一的又一次逆转！！</h2>
+            <p style ="margin-left: 112px; color:#999; font-size: 12pt;">10月9日 叔阿崖专题</p>
+            <div class = "image_pho">
+                <image src = "pho.png" width = 80%></image>
+            </div>
+            <p>
+              10月9日下午？？时，在日本东京第一法院举行的首次模拟法庭在经过两天的审理后以被告人绘濑真琴获得无罪判决结束。本次模拟法庭处理的是10月6日发生的绘濑土武六中毒遇害一案，庭审全程通过实时摄像直播。<br><br>
+              本次模拟法庭的委员长七年前法庭上的不败传奇、前律师成步堂龙一担任，辩方律师为初出茅庐的新人律师王泥喜法介，检方为检察院的摇滚巨星牙琉响也。在一波三折的庭审过程中，更加不为人知的黑暗秘密浮出水面：王泥喜律师指控曾经的
+              顶尖律师牙琉雾人为土武六凶杀案的真凶以及七年前成步堂龙一伪证一事的幕后黑手。<br><br>
+              王泥喜律师在法庭上提交了关键性证物——牙琉雾人与赝品师绘濑土武六七年前的来往书信的副本，
+              证实了牙琉雾人在七年前与赝品师有不当的金钱往来以及作伪证的行为。同时，通过科学技术勘探，警方检测到了信封里附带的邮票附着着杀死绘濑土武六的剧毒物奥托奎宁。
+              而经绘濑真琴的指认，信中被要求制作的赝品正是七年前将成步堂龙一推进无尽深渊的、的布应该天斋的临终手记。<br><br>
+              至此，七年前布应该天斋遇害案中出现伪证一事的真相水落石出：作伪证的律师并非成步堂龙一，而是在成步堂龙一之前的委托律师牙琉雾人。在委托赝品师绘濑土武六与绘濑真琴做出以假乱真的笔记后，牙琉雾人便给他们寄出了涂着剧毒物质的夺命邮票。只因年幼的绘濑真琴当时将信中邮票做收藏用，这场冷酷的谋杀才推迟了整整七年。<br><br>
+              据悉，牙琉雾人在六个月前在外国游客遇害案中被指控为一级谋杀，正在中央监狱服刑。在今日上午，他被作为特殊证人请上法庭，在被指控时表现得冷静自持。当王泥喜律师与牙琉检察官抽丝剥茧地将令人震撼的真相和盘托出时，牙琉雾人行使对案件的沉默权。<br><br>
+              牙琉雾人表示，信件副本是在没有许可的情况下被成步堂违规搜查，根据《日本国宪法》第35条规定：“对任何人的住所、文件以及持有物不得侵入、搜查或扣留。此项权利，除第33条规定外（相关逮捕的规定）”，因而无法被提交上法庭作为合法证物。他主张，实质性证据不足，检方不足以将他定罪。<br><br>
+              不过，牙琉雾人似乎并不清楚此次庭审是日本首次将“民意”纳入考量的实验法庭。对他所犯下的恶行的条条指控，即使无法通过层层森严的司法程序，也在此时清清楚楚地落在了日本民众的眼中。<br><br>
+              牙琉雾人在得知后，对陪审团机制表现出强烈的反对及歇斯底里的批判，他的行径几乎疯狂，尖锐的笑声笑声回荡在法庭中久久不散。<br><br>
+              在绘濑真琴获得无罪判决后，六位陪审员及法官一致认为牙琉雾人应当以三重一级谋杀罪定刑。
+
+
+
+
+
+
+            
+            <h3  style = "text-align:left; margin-left: 30px; color:#999">评论区</h3>
+            <div class = "comments">
+            <input id="username" placeholder = "请输入您的昵称" width:200px style="display: block; margin-bottom: 15px;margin-left: 30px">
+            <textarea id = "messageInput" placeholder="发表您的看法……" width: 200px  ></textarea>
+            <button id = "submitButton" style ="color: blue;">发布留言</button>
+            </div>
+            <div id = "messageList">
+
+            </div>
+             <script>
+                    const SUPABASE_URL =
+                    'https://buyqodbqbtdbhepxadrl.supabase.co';
+
+                    const SUPABASE_ANON_KEY =
+                    'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ1eXFvZGJxYnRkYmhlcHhhZHJsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODY5OTcwMDQsImV4cCI6MjEwMjU3MzAwNH0.r3fqmXd_sunzhJEa3r76VxmO3y0yN3DawVwMJ0j4Eng';
+                
+                    const db = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
+                    const button = document.getElementById("submitButton")
+                    const input = document.getElementById("messageInput");
+                    const name = document.getElementById("username")
+                    loadmsg()
+                    button.addEventListener("click", async function(){
+                        const text = input.value.trim()
+                        const username = name.value.trim() || "匿名用户"
+                        if(text ===""){
+                            alert("请输入留言"
+                            )
+                            return
+                        }
+                        const {error} = await db
+                            .from("message")
+                            .insert({content: text,
+                                user_name: username
+                        })
+
+                        if(error){
+                            console.log(error)
+                            alert("发布失败，请重试")
+                        }
+
+                        console.log(error)
+                        input.value =""
+                        loadmsg()
+                    })
+                    input.addEventListener("keydown", async function(event){
+                        if(event.key ==="Enter"){
+                            const text = input.value.trim()
+                            const username = name.value.trim() || "匿名用户"
+                        if(text ===""){
+                            alert("请输入留言"
+                            )
+                            return
+                        }
+                        const {error} = await db
+                            .from("message")
+                            .insert({content: text,
+                                user_name:username
+                            })
+                            
+
+                        if(error){
+                            console.log(error)
+                            alert("发布失败，请重试")
+                        }
+
+                        console.log(error)
+                        input.value =""
+                        name.value = ""
+                        loadmsg()
+                        }
+                        
+                    })
+
+                    
+                    async function loadmsg() {
+                        const{data, error} = await db
+                            .from("message")
+                            .select("*")
+
+                        console.log(data);
+                        console.log(error)
+                        
+                        const messageList = document.getElementById("messageList")
+                        messageList.innerHTML = ""
+                        data.forEach(function(msg){
+                            const message = document.createElement("div")
+
+
+                            const username = document.createElement("p")
+                            username.textContent = "用户" +  " " +msg.user_name + ":"
+                            username.style.fontSize="15px"
+                            username.style.fontWeight = "bold"
+
+
+                            const content = document.createElement("p")
+                            content.textContent = msg.content
+                            content.style.fontSize="13px"
+    
+
+
+                            message.appendChild(username)
+                            message.appendChild(content)
+
+
+                            messageList.appendChild(message)
+                        })
+                    }
+
+                    
+
+                </script>
+
+        </div>
+     
+
+    
+
+
+</body>
+</html>
